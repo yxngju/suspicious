@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-i18n-page-title="admin.page">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07080a">
+    <title>Admin — susboy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=UnifrakturCook:wght@700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="panel.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="supabase-config.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="admin.js" defer></script>
+  </head>
+  <body class="control-page admin-page">
+    <header class="control-header">
+      <a class="wordmark" href="index.html" aria-label="susboy home" data-i18n-aria-label="brand.home">susboy</a>
+      <nav class="led-menu" aria-label="Admin navigation" data-i18n-aria-label="admin.menu-label">
+        <a href="index.html" data-i18n="nav.view">View site</a>
+        <a href="account.html" data-i18n="nav.member">Member account</a>
+        <button class="language-toggle" type="button" data-language-toggle aria-label="Switch site language to Persian">فارسی</button>
+      </nav>
+    </header>
+
+    <main class="admin-shell">
+      <section class="admin-gate control-card" id="admin-gate" aria-labelledby="admin-title">
+        <p class="eyebrow"><span class="status-dot"></span> <span data-i18n="admin.gate-label">Private access / susboy</span></p>
+        <h1 id="admin-title" data-i18n="admin.gate-heading">Admin<br><span>sign in.</span></h1>
+        <form id="admin-login-form">
+          <label>
+            <span data-i18n="admin.identifier">Email or username</span>
+            <input id="admin-email" type="text" autocomplete="username" required>
+          </label>
+          <label>
+            <span data-i18n="admin.password">Password</span>
+            <input id="admin-password" type="password" autocomplete="current-password" required>
+          </label>
+          <button class="button button-light form-submit" type="submit"><span data-i18n="admin.open">Open dashboard</span> <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="form-status" id="admin-login-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="admin-dashboard" id="admin-dashboard" hidden>
+        <div class="admin-heading">
+          <div>
+            <p class="eyebrow"><span class="status-dot"></span> <span data-i18n="admin.gate-label">Private access / susboy</span></p>
+            <h1 data-i18n="admin.heading">Control<br><span>the signal.</span></h1>
+          </div>
+          <div class="admin-actions">
+            <span id="admin-identity"></span>
+            <button class="plain-button" id="refresh-dashboard" type="button" data-i18n="admin.refresh">Refresh data</button>
+            <button class="plain-button" id="admin-sign-out" type="button" data-i18n="admin.sign-out">Sign out</button>
+          </div>
+        </div>
+        <p class="form-status" id="admin-status" role="status" aria-live="polite"></p>
+
+        <section class="metric-grid" aria-label="Site overview" data-i18n-aria-label="admin.overview">
+          <article class="metric-card"><span data-i18n="admin.views">PAGE VIEWS</span><strong id="metric-page-views">—</strong><small data-i18n="admin.views-note">Aggregate homepage loads</small></article>
+          <article class="metric-card"><span data-i18n="admin.members">MEMBERS</span><strong id="metric-members">—</strong><small data-i18n="admin.members-note">Registered accounts</small></article>
+          <article class="metric-card"><span data-i18n="admin.beats">BEATS</span><strong id="metric-tracks">—</strong><small data-i18n="admin.beats-note">Published in the crate</small></article>
+          <article class="metric-card"><span data-i18n="admin.orders-open">OPEN ORDERS</span><strong id="metric-orders">—</strong><small data-i18n="admin.orders-note">Waiting for delivery</small></article>
+        </section>
+
+        <section class="admin-section" aria-labelledby="track-admin-heading">
+          <div class="admin-section-heading">
+            <div><p class="eyebrow" data-i18n="admin.crate-number">01 / The crate</p><h2 id="track-admin-heading" data-i18n="admin.manage-beats">Manage beats.</h2></div>
+          </div>
+          <form class="admin-form track-form" id="track-form">
+            <label><span data-i18n="admin.beat-title">Beat title</span><input name="title" maxlength="120" required></label>
+            <label><span data-i18n="admin.mood">Mood</span><input name="mood" maxlength="120" placeholder="Soulful · Late night" data-i18n-placeholder="admin.mood-placeholder"></label>
+            <label><span data-i18n="admin.style">Style</span><select name="style" required><option value="Soulful" data-i18n="crate.soulful">Soulful</option><option value="Atmospheric" data-i18n="crate.atmospheric">Atmospheric</option><option value="Hard" data-i18n="crate.hard">Hard</option></select></label>
+            <label><span data-i18n="admin.bpm">BPM</span><input name="bpm" type="number" min="1" max="300" required></label>
+            <label><span data-i18n="admin.key">Key</span><input name="musical-key" maxlength="30" placeholder="F minor" data-i18n-placeholder="admin.key-placeholder"></label>
+            <label class="file-field"><span data-i18n="admin.audio">Audio preview</span><input name="audio-file" type="file" accept="audio/*" required></label>
+            <button class="button button-light form-submit" type="submit"><span data-i18n="admin.upload">Upload beat</span> <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th data-i18n="admin.table-beat">Beat</th><th data-i18n="admin.table-style">Style</th><th data-i18n="admin.table-plays">Plays</th><th data-i18n="admin.table-added">Added</th><th></th></tr></thead>
+              <tbody id="admin-track-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-section" aria-labelledby="order-admin-heading">
+          <div class="admin-section-heading">
+            <div><p class="eyebrow" data-i18n="admin.orders-number">02 / Licensing</p><h2 id="order-admin-heading" data-i18n="admin.orders-heading">Track orders.</h2></div>
+          </div>
+          <form class="admin-form order-form" id="order-form">
+            <label><span data-i18n="admin.customer-name">Customer name</span><input name="customer-name" maxlength="120" required></label>
+            <label><span data-i18n="admin.customer-email">Customer email</span><input name="customer-email" type="email" required></label>
+            <label><span data-i18n="admin.order-beat">Beat</span><select name="track-id" id="order-track" required></select></label>
+            <label><span data-i18n="admin.order-license">License</span><select name="license-type" required><option value="mp3_lease" data-i18n="admin.license.mp3_lease">MP3 lease</option><option value="trackout_lease" data-i18n="admin.license.trackout_lease">Trackout lease</option><option value="exclusive" data-i18n="admin.license.exclusive">Exclusive</option></select></label>
+            <label class="order-notes"><span data-i18n="admin.notes">Notes</span><input name="notes" maxlength="1000"></label>
+            <button class="button button-primary form-submit" type="submit"><span data-i18n="admin.add-order">Add manual order</span> <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th data-i18n="admin.table-customer">Customer</th><th data-i18n="admin.table-beat-license">Beat / license</th><th data-i18n="admin.table-status">Status</th><th data-i18n="admin.table-created">Created</th></tr></thead>
+              <tbody id="admin-order-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-section" aria-labelledby="member-admin-heading">
+          <div class="admin-section-heading">
+            <div><p class="eyebrow" data-i18n="admin.members-number">03 / Members</p><h2 id="member-admin-heading" data-i18n="admin.members-heading">Registered users.</h2></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th data-i18n="admin.table-name">Name</th><th data-i18n="admin.table-email">Email</th><th data-i18n="admin.table-role">Role</th><th data-i18n="admin.table-joined">Joined</th></tr></thead>
+              <tbody id="admin-member-rows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

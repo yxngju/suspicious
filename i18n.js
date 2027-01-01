@@ -1,0 +1,411 @@
+const persianStrings = {
+  "page.home": "ساس‌بوی — بیت برای ضبط بعدی تو",
+  "page.description": "بیت‌های اصیل برای ضبط بعدی تو. پیش‌نمایش‌ها را گوش کن و درباره مجوز تماس بگیر.",
+  "nav.main": "منوی اصلی",
+  "nav.mobile": "منوی موبایل",
+  "nav.crate": "آرشیو بیت‌ها",
+  "nav.signals": "سیگنال‌ها",
+  "nav.licensing": "مجوز استفاده",
+  "nav.about": "درباره",
+  "nav.account": "حساب کاربری",
+  "nav.enter": "ورود به آرشیو",
+  "nav.back": "بازگشت به سایت",
+  "nav.admin": "پنل مدیریت",
+  "nav.view": "مشاهده سایت",
+  "nav.member": "حساب اعضا",
+  "nav.open": "باز کردن منو",
+  "nav.close": "بستن منو",
+  "brand.home": "صفحه اصلی ساس‌بوی",
+  "hero.eyebrow": "ساس‌بوی — فرکانس مستقل / ۰۰۱",
+  "hero.heading": "برای <span>احساس</span><br>جا باز کن.",
+  "hero.copy": "بیت‌های اصیل برای هنرمندانی که مسیر خودشان را می‌سازند. صدای خودت را پیدا کن و داستانش را بساز.",
+  "hero.explore": "دیدن بیت‌ها",
+  "hero.license": "انتخاب مجوز",
+  "hero.note": "صدا با نیت.<br>فضا برای داستان تو.",
+  "hero.caption.one": "سیگنال بیت / ۰۰۱",
+  "hero.caption.two": "برای آنچه در راه است",
+  "hero.crate": "در آرشیو",
+  "hero.original": "بیت‌های اصیل",
+  "hero.release": "انتشار تو",
+  "hero.ways": "راه‌های ساختن به سبک تو",
+  "hero.sound": "صدا<br>در حرکت",
+  "hero.follow": "دنبال کردن سیگنال",
+  "crate.number": "۰۱ / آرشیو بیت‌ها",
+  "crate.heading": "فرکانس خودت را <span>پیدا کن.</span>",
+  "crate.intro": "هر قطعه با یک حس شروع می‌شود.<br>قطعه‌ای را پیدا کن که شبیه توست.",
+  "crate.filter": "فیلتر بیت‌ها بر اساس سبک",
+  "crate.browse": "بر اساس حس بگرد",
+  "crate.all": "همه صداها",
+  "crate.soulful": "سول‌فول",
+  "crate.atmospheric": "اتمسفریک",
+  "crate.hard": "هارد",
+  "crate.notice": "پیش‌نمایش‌ها به‌زودی اینجا در دسترس خواهند بود. دنبال صدای خاصی هستی؟",
+  "crate.contact": "با ما تماس بگیر",
+  "signals.number": "۰۲ / مسیر صوتی",
+  "signals.intro": "هر بیت نقطه شروعی است.<br><span>ادامه مسیر با توست.</span>",
+  "signals.heading": "یک صدا.<br><span>همه فرکانس‌ها.</span>",
+  "signals.find": "۰۱ / پیدایش کن",
+  "signals.catch": "یک حس را بگیر.",
+  "signals.shape": "۰۲ / شکلش بده",
+  "signals.personal": "شخصی‌اش کن.",
+  "signals.build": "۰۳ / بسازش",
+  "signals.form": "به آن شکل بده.",
+  "signals.release": "۰۴ / منتشرش کن",
+  "signals.world": "به دنیا بسپارش.",
+  "signals.made": "با نیت ساخته شد.",
+  "signals.finished": "با تو کامل می‌شود.",
+  "license.number": "۰۳ / لایه‌های انتخاب",
+  "license.heading": "چشم‌انداز تو.<br><span>شرایط تو.</span>",
+  "license.intro": "مجوزی را انتخاب کن که با انتشار تو هماهنگ است. پیش از تصمیم، جزئیات را با هم بررسی می‌کنیم.",
+  "license.mp3": "اجاره MP3",
+  "license.mp3-copy": "شروعی برای دموها، انتشار مستقل و ساختن صدای خودت.",
+  "license.trackout": "اجاره ترک‌اوت",
+  "license.trackout-copy": "فضای بیشتر برای شکل دادن به میکس. درباره استم‌ها و نحوه استفاده از آن‌ها بپرس.",
+  "license.exclusive": "انحصاری",
+  "license.exclusive-copy": "دنبال اثری انحصاری هستی؟ درباره موجود بودن و شرایط صحبت کنیم.",
+  "license.ask": "درباره این مجوز بپرس",
+  "license.popular": "برای جزئیات کامل",
+  "license.note": "موجود بودن مجوز، حقوق و شرایط هر پروژه جداگانه تأیید می‌شود.",
+  "contact.number": "۰۴ / بیا چیزی بسازیم",
+  "contact.heading": "حسی برای<br><span>یک صدا داری؟</span>",
+  "contact.copy": "از پروژه‌ات بگو. راهی پیدا می‌کنیم که آن را به جلو ببرد.",
+  "contact.start": "شروع گفت‌وگو",
+  "contact.social": "شبکه‌های اجتماعی",
+  "contact.instagram": "اینستاگرام",
+  "contact.telegram": "تلگرام",
+  "footer.note": "صدای مستقل. امکان‌های تازه.",
+  "footer.back": "بازگشت به بالا ↑",
+  "player.label": "پخش‌کننده صوتی",
+  "player.play": "پخش بیت فعلی",
+  "player.pause": "توقف بیت فعلی",
+  "player.none": "هنوز بیتی انتخاب نشده",
+  "player.preview": "پیش‌نمایش",
+  "player.position": "موقعیت قطعه",
+  "unit.bpm": "ضرب در دقیقه",
+  "track.mood.after-hours": "سول‌فول · آخر شب",
+  "track.mood.blue-static": "اتمسفریک · متمرکز",
+  "track.mood.no-apologies": "هارد · بی‌تعارف",
+  "track.mood.uploaded": "قطعهٔ بارگذاری‌شده",
+  "style.Soulful": "سول‌فول",
+  "style.Atmospheric": "اتمسفریک",
+  "style.Hard": "هارد",
+  "track.preview": "پیش‌نمایش",
+  "track.soon": "به‌زودی",
+  "track.play": "پخش {title}",
+  "track.soon-aria": "پیش‌نمایش {title} به‌زودی",
+  "track.empty": "بیتی با این حال‌وهوا پیدا نشد.",
+  "track.play-error": "پخش «{title}» ممکن نشد. مسیر فایل صوتی را بررسی کن: {source}",
+  "track.load-error": "بارگذاری «{title}» ممکن نشد. مسیر فایل صوتی را بررسی کن: {source}",
+  "track.count-error": "پخش شروع شد، اما شمارش آن ذخیره نشد: {error}",
+  "catalog.error": "بارگذاری فهرست بیت‌ها ممکن نشد: {error}",
+  "catalog.views-error": "بیت‌ها بارگذاری شدند، اما شمارش بازدید ذخیره نشد: {error}",
+  "admin.page": "مدیریت — ساس‌بوی",
+  "account.page": "حساب کاربری — ساس‌بوی",
+  "account.intro-label": "فضای تو / ساس‌بوی",
+  "account.intro-heading": "حساب خودت را<br><span>بساز.</span>",
+  "account.intro-copy": "وارد حساب ساس‌بوی شو یا حسابی بساز تا برای گفت‌وگو درباره مجوز آماده باشی.",
+  "account.back": "بازگشت به بیت‌ها",
+  "account.member": "ورود اعضا",
+  "account.heading": "خوش برگشتی.",
+  "account.sign-in-tab": "ورود",
+  "account.sign-up-tab": "ساخت حساب",
+  "account.username": "نام کاربری یا ایمیل",
+  "account.username-signup": "نام کاربری",
+  "account.username-hint": "از ۳ تا ۲۴ حرف انگلیسی، عدد یا زیرخط استفاده کن.",
+  "account.tabs-label": "نوع ورود به حساب",
+  "account.create-heading": "فضای خودت را بساز.",
+  "account.password": "رمز عبور",
+  "account.sign-in": "ورود",
+  "account.sign-up": "ساخت حساب",
+  "account.signed-in": "وارد شدی",
+  "account.success-heading": "خوش آمدی.",
+  "account.success-copy": "حسابت آماده است. هر وقت خواستی درباره بیت یا مجوز پیام بده.",
+  "account.licensing": "دیدن مجوزها",
+  "account.sign-out": "خروج",
+  "account.setup": "برای فعال شدن ثبت‌نام و ورود، Supabase را پیکربندی کن.",
+  "account.creating": "در حال ساخت حساب…",
+  "account.signing-in": "در حال ورود…",
+  "account.session-error": "ورود انجام شد، اما ذخیره نشست در این مرورگر ناموفق بود: {error}",
+  "account.session-incomplete": "سرویس حساب، نشست ورود کامل برنگرداند.",
+  "account.sign-out-error": "خروج ناموفق بود: {error}",
+  "account.created": "حساب ساخته شد و وارد شدی.",
+  "account.username-label": "نام کاربری",
+  "account.password-hint": "حداقل ۸ نویسه",
+  "admin.gate-label": "دسترسی خصوصی / ساس‌بوی",
+  "admin.gate-heading": "ورود<br><span>مدیر.</span>",
+  "admin.identifier": "ایمیل یا نام کاربری",
+  "admin.password": "رمز عبور",
+  "admin.open": "باز کردن پنل",
+  "admin.heading": "کنترل<br><span>سیگنال.</span>",
+  "admin.refresh": "به‌روزرسانی",
+  "admin.sign-out": "خروج",
+  "admin.overview": "نمای کلی سایت",
+  "admin.views": "بازدید صفحه",
+  "admin.views-note": "مجموع بارگذاری صفحه اصلی",
+  "admin.members": "اعضا",
+  "admin.members-note": "حساب‌های ثبت‌شده",
+  "admin.beats": "بیت‌ها",
+  "admin.beats-note": "منتشرشده در آرشیو",
+  "admin.orders-open": "سفارش‌های باز",
+  "admin.orders-note": "در انتظار تحویل",
+  "admin.crate-number": "۰۱ / آرشیو بیت‌ها",
+  "admin.manage-beats": "مدیریت بیت‌ها.",
+  "admin.beat-title": "عنوان بیت",
+  "admin.mood": "حال‌وهوا",
+  "admin.mood-placeholder": "سول‌فول · آخر شب",
+  "admin.style": "سبک",
+  "admin.bpm": "سرعت (BPM)",
+  "admin.key": "گام",
+  "admin.key-placeholder": "فا مینور",
+  "admin.audio": "پیش‌نمایش صوتی",
+  "admin.upload": "بارگذاری بیت",
+  "admin.table-beat": "بیت",
+  "admin.table-style": "سبک",
+  "admin.table-plays": "پخش",
+  "admin.table-added": "تاریخ افزودن",
+  "admin.delete": "حذف",
+  "admin.delete-track": "حذف {title}",
+  "admin.no-beats": "هنوز بیتی اضافه نشده.",
+  "admin.orders-number": "۰۲ / مجوزها",
+  "admin.orders-heading": "سفارش‌های بیت.",
+  "admin.customer-name": "نام مشتری",
+  "admin.customer-email": "ایمیل مشتری",
+  "admin.order-beat": "بیت",
+  "admin.order-license": "نوع مجوز",
+  "admin.notes": "یادداشت",
+  "admin.add-order": "افزودن سفارش دستی",
+  "admin.table-customer": "مشتری",
+  "admin.table-beat-license": "بیت / مجوز",
+  "admin.table-status": "وضعیت",
+  "admin.table-created": "تاریخ ثبت",
+  "admin.no-orders": "هنوز سفارش دستی‌ای ثبت نشده.",
+  "admin.members-number": "۰۳ / اعضا",
+  "admin.members-heading": "کاربران ثبت‌شده.",
+  "admin.table-name": "نام کاربری",
+  "admin.table-email": "ایمیل",
+  "admin.table-role": "نقش",
+  "admin.table-joined": "تاریخ عضویت",
+  "admin.role.admin": "مدیر",
+  "admin.role.member": "عضو",
+  "admin.no-members": "هنوز حساب عضوی وجود ندارد.",
+  "admin.member-no-email": "حساب بدون ایمیل",
+  "admin.loading": "در حال بارگذاری اطلاعات پنل…",
+  "admin.up-to-date": "اطلاعات پنل به‌روز است.",
+  "admin.setup": "Supabase پیکربندی نشده. آدرس پروژه و کلید عمومی را در supabase-config.js وارد کن.",
+  "admin.verify-error": "تأیید دسترسی مدیر ممکن نشد: {error}",
+  "admin.no-access": "این حساب دسترسی مدیریت ندارد.",
+  "admin.checking": "در حال بررسی دسترسی…",
+  "admin.select-beat": "یک بیت انتخاب کن",
+  "admin.add-beat-first": "ابتدا یک بیت اضافه کن",
+  "admin.status.pending": "در انتظار",
+  "admin.status.confirmed": "تأییدشده",
+  "admin.status.delivered": "تحویل‌شده",
+  "admin.status.cancelled": "لغوشده",
+  "admin.license.mp3_lease": "اجاره MP3",
+  "admin.license.trackout_lease": "اجاره ترک‌اوت",
+  "admin.license.exclusive": "انحصاری",
+  "admin.order-status-label": "وضعیت سفارش {name}",
+  "admin.order-status-error": "وضعیت سفارش به‌روزرسانی نشد: {error}",
+  "admin.order-status-updated": "وضعیت سفارش به‌روز شد.",
+  "admin.delete-confirm": "«{title}» از فهرست حذف شود؟",
+  "admin.delete-error": "حذف بیت ممکن نشد: {error}",
+  "admin.file-delete-error": "بیت حذف شد، اما فایل صوتی پاک نشد: {error}",
+  "admin.deleted": "بیت و فایل صوتی حذف شدند.",
+  "admin.choose-audio": "یک فایل صوتی برای بارگذاری انتخاب کن.",
+  "admin.uploading": "در حال بارگذاری بیت و فایل صوتی…",
+  "admin.upload-error": "بارگذاری فایل صوتی ناموفق بود: {error}",
+  "admin.save-error": "ذخیره بیت ناموفق بود: {error}",
+  "admin.save-cleanup-error": "ذخیره بیت ناموفق بود: {error}. پاک‌سازی فایل هم ناموفق بود: {cleanupError}",
+  "admin.added-beat": "بیت به آرشیو اضافه شد.",
+  "admin.valid-beat": "برای این سفارش یک بیت معتبر انتخاب کن.",
+  "admin.add-order-error": "افزودن سفارش ناموفق بود: {error}",
+  "admin.order-added": "سفارش دستی اضافه شد.",
+  "admin.signed-out": "از حساب خارج شدی.",
+  "admin.sign-out-error": "خروج ناموفق بود: {error}",
+  "admin.error.page-views": "بازدید صفحه",
+  "admin.error.members": "اعضا",
+  "admin.error.beats": "بیت‌ها",
+  "admin.error.plays": "شمارش پخش",
+  "admin.error.orders": "سفارش‌ها",
+  "account.menu-label": "منوی حساب کاربری",
+  "admin.menu-label": "منوی مدیریت",
+  "unit.track-count": "بیت",
+};
+
+const englishStrings = {
+  "page.home": "susboy — Beats for your next record",
+  "page.description": "Original beats, made to move your next record. Listen to previews and get in touch about licensing.",
+  "account.page": "Account — susboy",
+  "admin.page": "Admin — susboy",
+  "nav.main": "Main navigation",
+  "nav.mobile": "Mobile navigation",
+  "nav.open": "Open navigation",
+  "nav.close": "Close navigation",
+  "brand.home": "susboy home",
+  "crate.filter": "Filter beats by style",
+  "contact.social": "Social media",
+  "player.label": "Audio player",
+  "player.play": "Play current beat",
+  "player.pause": "Pause current beat",
+  "player.position": "Track position",
+  "account.menu-label": "Account navigation",
+  "admin.menu-label": "Admin navigation",
+  "admin.overview": "Site overview",
+  "account.tabs-label": "Account action",
+  "account.username": "Username or email",
+  "account.username-signup": "Username",
+  "account.username-hint": "Use 3-24 letters, numbers, or underscores.",
+  "account.create-heading": "Create your space.",
+  "admin.delete-track": "Delete {title}",
+  "admin.status.pending": "pending",
+  "admin.status.confirmed": "confirmed",
+  "admin.status.delivered": "delivered",
+  "admin.status.cancelled": "cancelled",
+  "admin.license.mp3_lease": "mp3 lease",
+  "admin.license.trackout_lease": "trackout lease",
+  "admin.license.exclusive": "exclusive",
+  "admin.role.admin": "admin",
+  "admin.role.member": "member",
+  "admin.member-no-email": "Username account",
+  "admin.sign-out-error": "Sign out failed: {error}",
+  "unit.bpm": "BPM",
+  "style.Soulful": "Soulful",
+  "style.Atmospheric": "Atmospheric",
+  "style.Hard": "Hard",
+  "track.mood.after-hours": "Soulful · Late night",
+  "track.mood.blue-static": "Atmospheric · Focused",
+  "track.mood.no-apologies": "Hard · Unfiltered",
+  "track.mood.uploaded": "Uploaded track",
+  "track.preview": "Preview",
+  "track.soon": "Coming soon",
+  "track.play": "Play {title}",
+  "track.soon-aria": "{title} preview coming soon",
+  "track.empty": "No beats match this mood yet.",
+  "track.play-error": "Could not play \"{title}\". Check that the audio file exists at {source}.",
+  "track.load-error": "Could not load \"{title}\". Check that the audio file exists at {source}.",
+  "track.count-error": "Playback started, but its play count could not be saved: {error}",
+  "catalog.error": "The beat catalog could not be loaded: {error}",
+  "catalog.views-error": "Beats loaded, but the page-view count could not be saved: {error}",
+  "account.setup": "Account access is not connected yet. Configure Supabase to enable registration and sign-in.",
+  "account.creating": "Creating your account…",
+  "account.signing-in": "Signing in…",
+  "account.session-error": "Signed in, but this browser could not save the session: {error}",
+  "account.session-incomplete": "The account service returned an incomplete sign-in session.",
+  "account.sign-out-error": "Sign out failed: {error}",
+  "account.created": "Account created and signed in.",
+  "admin.setup": "Supabase is not configured. Add the project URL and publishable key in supabase-config.js.",
+  "admin.loading": "Loading dashboard data…",
+  "admin.up-to-date": "Dashboard data is up to date.",
+  "admin.verify-error": "Could not verify admin access: {error}",
+  "admin.no-access": "This account does not have admin access.",
+  "admin.checking": "Checking access…",
+  "admin.select-beat": "Select a beat",
+  "admin.add-beat-first": "Add a beat first",
+  "admin.order-status-label": "Order status for {name}",
+  "admin.order-status-error": "Order status could not be updated: {error}",
+  "admin.order-status-updated": "Order status updated.",
+  "admin.mood-placeholder": "Soulful · Late night",
+  "admin.key-placeholder": "F minor",
+  "admin.delete-confirm": "Delete \"{title}\" from the catalog?",
+  "admin.delete-error": "Beat could not be deleted: {error}",
+  "admin.file-delete-error": "Beat deleted, but its audio file could not be removed: {error}",
+  "admin.deleted": "Beat and audio file deleted.",
+  "admin.choose-audio": "Choose an audio file to upload.",
+  "admin.uploading": "Uploading beat and audio…",
+  "admin.upload-error": "Audio upload failed: {error}",
+  "admin.save-error": "Beat could not be saved: {error}",
+  "admin.save-cleanup-error": "Beat could not be saved: {error}. Uploaded audio cleanup also failed: {cleanupError}",
+  "admin.added-beat": "Beat added to the crate.",
+  "admin.valid-beat": "Select a valid beat for this order.",
+  "admin.add-order-error": "Order could not be added: {error}",
+  "admin.order-added": "Manual order added.",
+  "admin.signed-out": "Signed out.",
+  "admin.error.page-views": "Page views",
+  "admin.error.members": "Members",
+  "admin.error.beats": "Beats",
+  "admin.error.plays": "Play counts",
+  "admin.error.orders": "Orders",
+  "admin.no-beats": "No beats have been added.",
+  "admin.no-orders": "No manual orders yet.",
+  "admin.no-members": "No member accounts yet.",
+  "admin.delete": "Delete",
+};
+
+const messages = { en: englishStrings, fa: persianStrings };
+let currentLanguage = "en";
+
+function translate(key, values = {}) {
+  let message = messages[currentLanguage][key] || messages.en[key] || key;
+  for (const [name, value] of Object.entries(values)) {
+    message = message.replaceAll(`{${name}}`, String(value));
+  }
+  return message;
+}
+
+function applyLanguage(language, persist = true) {
+  currentLanguage = language === "fa" ? "fa" : "en";
+  const isPersian = currentLanguage === "fa";
+  document.documentElement.lang = isPersian ? "fa" : "en";
+  document.documentElement.dir = isPersian ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const key = element.dataset.i18n;
+    if (isPersian && persianStrings[key]) element.innerHTML = persianStrings[key];
+    else if (!isPersian && element.dataset.i18nEnglish) element.innerHTML = element.dataset.i18nEnglish;
+    else if (!isPersian) element.dataset.i18nEnglish = element.innerHTML;
+  });
+
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+    element.setAttribute("aria-label", translate(element.dataset.i18nAriaLabel));
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
+    element.setAttribute("placeholder", translate(element.dataset.i18nPlaceholder));
+  });
+  document.querySelectorAll("[data-i18n-title]").forEach((element) => {
+    element.setAttribute("title", translate(element.dataset.i18nTitle));
+  });
+  document.querySelectorAll("[data-i18n-content]").forEach((element) => {
+    element.setAttribute("content", translate(element.dataset.i18nContent));
+  });
+
+  const pageTitleKey = document.documentElement.dataset.i18nPageTitle;
+  if (pageTitleKey) document.title = translate(pageTitleKey);
+
+  document.querySelectorAll("[data-language-toggle]").forEach((button) => {
+    button.textContent = isPersian ? "English" : "فارسی";
+    button.setAttribute("aria-label", isPersian ? "Switch site language to English" : "تغییر زبان سایت به فارسی");
+  });
+
+  if (persist) {
+    try {
+      localStorage.setItem("susboy-language", currentLanguage);
+    } catch {
+      // Keep the current page language even when browser storage is unavailable.
+    }
+  }
+  document.dispatchEvent(new CustomEvent("susboy-language-change", { detail: { language: currentLanguage } }));
+}
+
+let savedLanguage = "en";
+try {
+  savedLanguage = localStorage.getItem("susboy-language") || "en";
+} catch {
+  savedLanguage = "en";
+}
+
+document.querySelectorAll("[data-i18n]").forEach((element) => {
+  element.dataset.i18nEnglish = element.innerHTML;
+});
+document.querySelectorAll("[data-language-toggle]").forEach((button) => {
+  button.addEventListener("click", () => applyLanguage(currentLanguage === "en" ? "fa" : "en"));
+});
+
+window.susboyI18n = {
+  t: translate,
+  get language() {
+    return currentLanguage;
+  },
+  setLanguage: applyLanguage,
+};
+
+applyLanguage(savedLanguage, false);

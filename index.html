@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-i18n-page-title="page.home">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111110">
+    <meta name="description" content="Original beats, made to move your next record. Listen to previews and get in touch about licensing." data-i18n-content="page.description">
+    <title>susboy — Beats for your next record</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=UnifrakturCook:wght@700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="supabase-config.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="susboy home" data-i18n-aria-label="brand.home">susboy</a>
+      <nav class="main-nav led-menu" aria-label="Main navigation" data-i18n-aria-label="nav.main">
+        <a href="#beats" data-i18n="nav.crate">THE CRATE</a>
+        <a href="#signals" data-i18n="nav.signals">SIGNALS</a>
+        <a href="#licensing" data-i18n="nav.licensing">LICENSING</a>
+        <a href="#contact" data-i18n="nav.about">ABOUT</a>
+        <a href="account.html" data-i18n="nav.account">ACCOUNT</a>
+        <button class="language-toggle" type="button" data-language-toggle aria-label="Switch site language to Persian">فارسی</button>
+      </nav>
+      <a class="header-cta" href="#beats"><span data-i18n="nav.enter">ENTER THE CRATE</span> <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation" data-i18n-aria-label="nav.open">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav led-menu" id="mobile-nav" aria-label="Mobile navigation" data-i18n-aria-label="nav.mobile" hidden>
+      <a href="#beats" data-i18n="nav.crate">The crate</a>
+      <a href="#signals" data-i18n="nav.signals">Signals</a>
+      <a href="#licensing" data-i18n="nav.licensing">Licensing</a>
+      <a href="#contact" data-i18n="nav.about">About</a>
+      <a href="account.html" data-i18n="nav.account">Account</a>
+      <button class="language-toggle" type="button" data-language-toggle aria-label="Switch site language to Persian">فارسی</button>
+    </nav>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> <span data-i18n="hero.eyebrow">SUSBOY — independent frequency / 001</span></p>
+          <h1 data-i18n="hero.heading">MAKE<br>ROOM FOR<br><span>FEELING.</span></h1>
+          <p class="hero-copy" data-i18n="hero.copy">Original beats for artists with somewhere to go. Find the sound, catch the feeling, make it yours.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#beats"><span data-i18n="hero.explore">Explore the crate</span> <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#licensing"><span data-i18n="hero.license">Find your license</span> <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-mark" aria-hidden="true">✳</span>
+            <span data-i18n="hero.note">Sound with intention.<br>Space for your story.</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-glow"></div>
+          <div class="art-ring art-ring-one"></div>
+          <div class="art-ring art-ring-two"></div>
+          <div class="cd-scene" aria-hidden="true">
+            <div class="cd-disc">
+              <div class="cd-label">
+                <span>SUSBOY</span>
+                <strong>001</strong>
+                <i></i>
+              </div>
+            </div>
+          </div>
+          <div class="art-stamp">SB<br><span>001</span></div>
+          <div class="art-caption"><span data-i18n="hero.caption.one">BEAT SIGNAL / 001</span><span data-i18n="hero.caption.two">BUILT FOR WHAT'S NEXT</span></div>
+          <div class="hero-data-stack">
+            <article class="hero-data-card">
+              <span data-i18n="hero.crate">IN THE CRATE</span>
+              <strong id="hero-track-count">03</strong>
+              <small data-i18n="hero.original">ORIGINAL BEATS</small>
+            </article>
+            <article class="hero-data-card">
+              <span data-i18n="hero.release">YOUR RELEASE</span>
+              <strong>∞</strong>
+              <small data-i18n="hero.ways">WAYS TO MAKE IT YOURS</small>
+            </article>
+          </div>
+          <div class="hero-art-label" data-i18n="hero.sound">SOUND<br>IN MOTION</div>
+          <div class="art-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <a class="scroll-cue" href="#signals"><span></span> <span data-i18n="hero.follow">Follow the signal</span></a>
+      </section>
+
+      <section class="beats-section section-wrap" id="beats">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="crate.number">01 / The crate</p>
+            <h2 data-i18n="crate.heading">Find your <span>frequency.</span></h2>
+          </div>
+          <p class="section-intro" data-i18n="crate.intro">Every track starts with a feeling.<br>Find the one that sounds like yours.</p>
+        </div>
+        <div class="filter-row" aria-label="Filter beats by style" data-i18n-aria-label="crate.filter">
+          <span class="filter-label" data-i18n="crate.browse">Browse by mood</span>
+          <button class="filter-chip is-active" type="button" data-filter="All"><span data-i18n="crate.all">All sounds</span> <span id="all-track-count">03</span></button>
+          <button class="filter-chip" type="button" data-filter="Soulful" data-i18n="crate.soulful">Soulful</button>
+          <button class="filter-chip" type="button" data-filter="Atmospheric" data-i18n="crate.atmospheric">Atmospheric</button>
+          <button class="filter-chip" type="button" data-filter="Hard" data-i18n="crate.hard">Hard</button>
+        </div>
+        <div class="track-list" id="track-list" aria-live="polite"></div>
+        <p class="audio-notice" id="audio-notice"><span data-i18n="crate.notice">Previews will be available here soon. Want to hear a specific sound?</span> <a href="#contact" data-i18n="crate.contact">Get in touch</a>.</p>
+        <p class="service-status" id="service-status" role="status" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="manifesto" id="signals">
+        <div class="manifesto-topline">
+          <div class="manifesto-index" data-i18n="signals.number">02 / Sonic direction</div>
+          <p data-i18n="signals.intro">Every beat is a starting point.<br><span>Where it goes is up to you.</span></p>
+        </div>
+        <h2 data-i18n="signals.heading">ONE SOUND.<br><span>EVERY FREQUENCY.</span></h2>
+        <div class="signal-grid">
+          <article class="signal-cell signal-cell-image">
+            <span class="signal-cell-index" data-i18n="signals.find">01 / FIND IT</span>
+            <div class="signal-wave signal-wave-one" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <strong data-i18n="signals.catch">Catch a feeling.</strong>
+          </article>
+          <article class="signal-cell">
+            <span class="signal-cell-index" data-i18n="signals.shape">02 / SHAPE IT</span>
+            <div class="signal-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+            <strong data-i18n="signals.personal">Make it personal.</strong>
+          </article>
+          <article class="signal-cell">
+            <span class="signal-cell-index" data-i18n="signals.build">03 / BUILD IT</span>
+            <div class="signal-cross" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <strong data-i18n="signals.form">Let it take form.</strong>
+          </article>
+          <article class="signal-cell signal-cell-release">
+            <span class="signal-cell-index" data-i18n="signals.release">04 / RELEASE IT</span>
+            <div class="signal-pulse" aria-hidden="true"><i></i><i></i><i></i></div>
+            <strong data-i18n="signals.world">Put it into the world.</strong>
+          </article>
+        </div>
+        <div class="manifesto-bottom"><span data-i18n="signals.made">Made with intention.</span><span data-i18n="signals.finished">Finished by you.</span></div>
+      </section>
+
+      <section class="licensing-section section-wrap" id="licensing">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="license.number">03 / Intelligence layers</p>
+            <h2 data-i18n="license.heading">Your vision.<br><span>Your terms.</span></h2>
+          </div>
+          <p class="section-intro" data-i18n="license.intro">Choose the kind of license that fits your release. Reach out and we’ll talk through the details before you commit.</p>
+        </div>
+        <div class="license-grid">
+          <article class="license-card">
+            <span class="license-number">01</span>
+            <h3 data-i18n="license.mp3">MP3 Lease</h3>
+            <p data-i18n="license.mp3-copy">A starting point for demos, independent releases, and building your sound.</p>
+            <a href="#contact"><span data-i18n="license.ask">Ask about this license</span> <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="license-card license-card-featured">
+            <span class="license-number">02</span>
+            <span class="popular-tag" data-i18n="license.popular">For the full picture</span>
+            <h3 data-i18n="license.trackout">Trackout Lease</h3>
+            <p data-i18n="license.trackout-copy">More room to shape the mix. Ask about stems and usage for your project.</p>
+            <a href="#contact"><span data-i18n="license.ask">Ask about this license</span> <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="license-card">
+            <span class="license-number">03</span>
+            <h3 data-i18n="license.exclusive">Exclusive</h3>
+            <p data-i18n="license.exclusive-copy">Looking for something exclusive? Let’s talk availability and terms.</p>
+            <a href="#contact"><span data-i18n="license.ask">Ask about this license</span> <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="license-footnote" data-i18n="license.note">License availability, rights, and terms are confirmed directly for each project.</p>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-inner">
+          <p class="eyebrow" data-i18n="contact.number">04 / Let’s make something</p>
+          <h2 data-i18n="contact.heading">Got a feeling<br>for <span>a sound?</span></h2>
+          <p data-i18n="contact.copy">Tell us what you’re working on. We’ll find the right way to move it forward.</p>
+          <a class="button button-light" href="mailto:hello@example.com"><span data-i18n="contact.start">Start a conversation</span> <span aria-hidden="true">↗</span></a>
+          <div class="social-links" aria-label="Social media" data-i18n-aria-label="contact.social">
+            <a href="https://www.instagram.com/itsuspicious?gwpx=MXRhd2dwbXh3NzA2Mw==" target="_blank" rel="noreferrer"><span data-i18n="contact.instagram">Instagram</span> <span aria-hidden="true">↗</span></a>
+            <a href="https://t.me/itwilllbeoversoon" target="_blank" rel="noreferrer"><span data-i18n="contact.telegram">Telegram</span> <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/@yourchannel" target="_blank" rel="noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+            <a href="https://www.tiktok.com/@yourhandle" target="_blank" rel="noreferrer">TikTok <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="contact-orbit orbit-one"></div>
+        <div class="contact-orbit orbit-two"></div>
+        <div class="contact-spark">✳</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#top" aria-label="susboy home" data-i18n-aria-label="brand.home">susboy</a>
+      <span class="footer-note" data-i18n="footer.note">Independent sound. Open possibilities.</span>
+      <a class="back-top" href="#top" data-i18n="footer.back">Back to top ↑</a>
+      <span class="copyright">© <span id="year"></span> susboy</span>
+    </footer>
+
+    <aside class="player-bar" id="player-bar" aria-label="Audio player" data-i18n-aria-label="player.label" hidden>
+      <button class="player-toggle" id="player-toggle" type="button" aria-label="Play current beat" data-i18n-aria-label="player.play"></button>
+      <div class="player-track">
+        <span class="player-title" id="player-title" data-i18n="player.none">No track selected</span>
+        <span class="player-subtitle" id="player-subtitle" data-i18n="player.preview">Preview</span>
+      </div>
+      <span class="player-time" id="player-current">0:00</span>
+      <input class="player-progress" id="player-progress" type="range" min="0" max="100" value="0" aria-label="Track position" data-i18n-aria-label="player.position">
+      <span class="player-time" id="player-duration">0:00</span>
+      <audio id="audio-element" preload="metadata"></audio>
+    </aside>
+  </body>
+</html>
